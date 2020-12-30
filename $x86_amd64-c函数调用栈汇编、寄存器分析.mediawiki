@@ -5,7 +5,7 @@
 
 <img src="images/clip_image002.png" alt="img" style="zoom:80%;" align=left />
 
-<img src="images/clip_image003.png" alt="img" style="zoom:75%;" div align=left />
+<img src="images/clip_image003.png" alt="img" style="zoom:75%;" align=left />
 
 使用 **b *func** 将断点打在汇编层函数入口，如果不加*则会中断在源码层的函数入口处，反汇编后看不到函数参数相关的汇编操作
 
@@ -13,7 +13,7 @@
 
 <img src="images/clip_image002-1609333484393.png" alt="clip_image002-1609333484393.png" style="zoom:80%;" align=left />
 
-<img src="images/clip_image003-1609333484393.png" alt="clip_image003-1609333484393.png" style="zoom:80%;" div align=left />
+<img src="images/clip_image003-1609333484393.png" alt="clip_image003-1609333484393.png" style="zoom:80%;" align=left />
 
 <img src="images/1609333581521.png" alt="1609333581521" style="zoom:80%;" align=left />
 
