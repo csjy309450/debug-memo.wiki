@@ -1,4 +1,5 @@
-<h1 id="1">$x86_amd64 c函数调用汇编&寄存器分析</h1>
+<h1 id="1">$x86_amd64 c函数调用栈汇编、寄存器分析</h1>
+
 <img src="images/clip_image001.png" alt="clip_image001" style="zoom:80%;" div align=left />
 
  以函数为例
