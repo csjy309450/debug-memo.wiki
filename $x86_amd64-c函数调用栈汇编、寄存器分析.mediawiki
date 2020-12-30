@@ -1,15 +1,15 @@
 <h1 id="1">$x86_amd64 c函数调用栈汇编、寄存器分析</h1>
-<img src="images/clip_image001.png" alt="clip_image001" style="zoom:80%;" align=left />
+<img src="images/clip_image001.png" alt="clip_image001" style="zoom:80%;" />
 
  以函数为例
 
-<img src="images/clip_image002.png" alt="img" style="zoom:80%;" align=left />
+<img src="images/clip_image002.png" alt="img" style="zoom:80%;" />
 
-<img src="images/clip_image003.png" alt="img" style="zoom:75%;" align=left />
+<img src="images/clip_image003.png" alt="img" style="zoom:75%;" />
 
 使用 **b *func** 将断点打在汇编层函数入口，如果不加*则会中断在源码层的函数入口处，反汇编后看不到函数参数相关的汇编操作
 
-<img src="images/clip_image001-1609333484393.png" alt="clip_image001-1609333484393" style="zoom:80%;" align=left />
+<img src="images/clip_image001-1609333484393.png" alt="clip_image001-1609333484393" style="zoom:80%;" />
 
 <img src="images/clip_image002-1609333484393.png" alt="clip_image002-1609333484393.png" style="zoom:80%;" align=left />
 
